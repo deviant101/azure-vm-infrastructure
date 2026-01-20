@@ -1,0 +1,19 @@
+# Copy this file to terraform.tfvars and update with your values
+
+resource_group_name   = "rg-vms-demo"
+location              = "East US"
+prefix                = "demo"
+vnet_name             = "vnet-main"
+vnet_address_space    = "10.0.0.0/16"
+subnet_name           = "subnet-vms"
+subnet_address_prefix = "10.0.1.0/24"
+vm_size               = "Standard_B2s"
+admin_username        = "azureuser"
+# admin_password should be set via environment variable or prompted
+# admin_password      = "YourSecurePassword123!"
+
+tags = {
+  Environment = "Development"
+  ManagedBy   = "Terraform"
+  Project     = "VM Demo"
+}
