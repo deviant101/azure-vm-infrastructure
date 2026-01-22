@@ -10,7 +10,7 @@ subnet_address_prefix = "10.0.1.0/24"
 vm_size               = "Standard_B2s"
 admin_username        = "azureuser"
 # admin_password should be set via environment variable or prompted
-# admin_password      = "YourSecurePassword123!"
+# admin_password      = "YourPass#123"
 
 tags = {
   Environment = "Development"
